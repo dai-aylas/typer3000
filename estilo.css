@@ -1,0 +1,155 @@
+/*RESPONSIVO CELULAR*/
+@media (max-width: 767px){
+    body {
+        display: flex;
+        align-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+
+        font-family: 'Courier New', Courier, monospace;
+        color: #593425;
+
+        padding: 3vh;
+
+        background-image: url("fondocelu.jpg");
+
+        background-size: 80vh;
+        margin-top: 2vh;
+    }
+    .content{
+        background-color: #ffce5381;
+        border-radius: 5dvh;
+        padding: 10vh;
+    }
+    h1 {
+    margin-bottom: 5vh;
+    }
+    p{
+        font-size: larger;
+    }
+    #wordContainer {
+        font-size: 5vh;
+        display: inline-block;
+        white-space: pre;
+        padding: 10px;
+        width: 30vh;
+    }
+
+    .letter {
+        display: inline-block;
+        padding: 2px 4px;
+        transition: color 0.2s;
+    }
+
+    .correct {
+    color: rgb(255, 162, 31);
+    }
+
+    .incorrect {
+    color: red;
+    }
+    .game-over{
+        height: 65vh;
+    }
+    img{
+        height: 28vh;
+    }
+    button{
+        background-color: #ffda90;
+        font-family: 'Courier New', Courier, monospace;
+        margin-top: 2vh;
+        width: 30vh;
+        height: 5vh;
+        border-radius: 5dvb;
+        border-color: #593425;
+        cursor: pointer;
+        display: inline-block;
+        transition: transform 0.3s ease;
+    }
+        
+    button:hover{
+        transform: scale(1.2);
+    }
+}
+
+/*RESPONSIVO COMPU*/
+@media (min-width: 767px){
+    body {
+        display: flex;
+        align-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+
+        font-family: 'Courier New', Courier, monospace;
+        color: #593425;
+
+        padding: 3vh;
+
+        background-image: url("fondocompu.jpg");
+
+        background-size: 100vh;
+        margin-top: 2vh;
+    }
+    .content{
+        background-color: #ffce5381;
+        border-radius: 5dvh;
+        padding: 8vh;
+    }
+    h1 {
+    margin-bottom: 5vh;
+    }
+    p{
+        font-size: larger;
+    }
+    #wordContainer {
+        font-size: 5vh;
+        font-weight: bold;
+        display: inline-block;
+        white-space: pre;
+        padding: 5px;
+        width: 30vh;
+    }
+
+    .letter {
+        display: inline-block;
+        padding: 2px 4px;
+        transition: color 0.2s;
+    }
+
+    .correct {
+    color: rgb(0, 105, 47);
+    }
+
+    .incorrect {
+    color: rgb(167, 0, 0);
+    }
+    .game-over{
+        display: flex;
+        align-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+        height: 70vh;
+    }
+    img{
+        height: 25vh;
+    }
+    button{
+        background-color: #ffda90;
+        font-family: 'Courier New', Courier, monospace;
+        margin: 2vh;
+        width: 30vh;
+        height: 5vh;
+        border-radius: 5dvb;
+        border-color: #593425;
+        cursor: pointer;
+        display: inline-block;
+        transition: transform 0.3s ease;
+    }
+        
+    button:hover{
+        transform: scale(1.2);
+    }
+}
